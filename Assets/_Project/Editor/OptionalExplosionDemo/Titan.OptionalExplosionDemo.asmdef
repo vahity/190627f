@@ -1,0 +1,6 @@
+{
+    "name": "Titan.OptionalExplosionDemo",
+    "references": [],
+    "defineConstraints": ["TITAN_ENABLE_CINEMACHINE_DEMO"],
+    "autoReferenced": false
+}

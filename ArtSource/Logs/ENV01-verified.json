@@ -1,0 +1,460 @@
+{
+  "issues": [],
+  "exports": {
+    "SM_ARC_Span_A_LOD0": {
+      "triangles": 4868,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.63,
+          -8.25
+        ],
+        [
+          4.0,
+          4.63,
+          4.876
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.6578,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Pavilion_A_LOD0": {
+      "triangles": 15580,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -8.135,
+          -5.41,
+          -8.25
+        ],
+        [
+          8.135,
+          5.41,
+          13.79
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.5802,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Terminal_A_LOD0": {
+      "triangles": 2412,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.175,
+          -8.25
+        ],
+        [
+          3.69,
+          4.175,
+          4.595
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.6153,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Sunfall_A_LOD0": {
+      "triangles": 10560,
+      "slots": [
+        "M_ARC_SunfallQ"
+      ],
+      "bounds": [
+        [
+          -0.86905,
+          -0.86979,
+          -0.0
+        ],
+        [
+          0.86864,
+          0.86972,
+          5.17959
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.7382,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Span_A_LOD1": {
+      "triangles": 964,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.175,
+          -8.25
+        ],
+        [
+          4.0,
+          4.175,
+          4.876
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.5964,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Pavilion_A_LOD1": {
+      "triangles": 3988,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -8.135,
+          -5.41,
+          -8.25
+        ],
+        [
+          8.135,
+          5.41,
+          13.79
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.6229,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Terminal_A_LOD1": {
+      "triangles": 548,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.175,
+          -8.25
+        ],
+        [
+          3.56,
+          4.175,
+          4.595
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.5974,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Sunfall_A_LOD1": {
+      "triangles": 3120,
+      "slots": [
+        "M_ARC_SunfallQ"
+      ],
+      "bounds": [
+        [
+          -0.86415,
+          -0.86676,
+          -0.0
+        ],
+        [
+          0.86499,
+          0.86732,
+          5.17959
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.7216,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Span_A_LOD2": {
+      "triangles": 348,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.175,
+          -8.25
+        ],
+        [
+          4.0,
+          4.175,
+          4.646
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.4875,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Pavilion_A_LOD2": {
+      "triangles": 1172,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -8.135,
+          -5.41,
+          -8.25
+        ],
+        [
+          8.135,
+          5.41,
+          13.79
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.6835,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Terminal_A_LOD2": {
+      "triangles": 316,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -4.0,
+          -4.175,
+          -8.25
+        ],
+        [
+          3.56,
+          4.175,
+          4.595
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.574,
+      "overlapFaces": 0
+    },
+    "SM_ARC_Sunfall_A_LOD2": {
+      "triangles": 736,
+      "slots": [
+        "M_ARC_SunfallQ"
+      ],
+      "bounds": [
+        [
+          -0.85981,
+          -0.86027,
+          -0.0
+        ],
+        [
+          0.86226,
+          0.86077,
+          5.17959
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.7077,
+      "overlapFaces": 0
+    },
+    "UCX_ARC_Span_A": {
+      "triangles": 108,
+      "slots": [],
+      "bounds": [
+        [
+          -4.0,
+          -3.71,
+          -0.54
+        ],
+        [
+          4.0,
+          3.71,
+          4.6
+        ]
+      ],
+      "zeroArea": 0
+    },
+    "UCX_ARC_Pavilion_A": {
+      "triangles": 168,
+      "slots": [],
+      "bounds": [
+        [
+          -8.0,
+          -5.03,
+          -0.54
+        ],
+        [
+          8.0,
+          5.03,
+          9.09
+        ]
+      ],
+      "zeroArea": 0
+    },
+    "UCX_ARC_Terminal_A": {
+      "triangles": 84,
+      "slots": [],
+      "bounds": [
+        [
+          -4.0,
+          -3.71,
+          -0.54
+        ],
+        [
+          3.0,
+          3.71,
+          4.6
+        ]
+      ],
+      "zeroArea": 0
+    },
+    "UCX_ARC_Sunfall_A": {
+      "triangles": 92,
+      "slots": [],
+      "bounds": [
+        [
+          -0.931,
+          -0.931,
+          -0.0
+        ],
+        [
+          0.931,
+          0.931,
+          5.16
+        ]
+      ],
+      "zeroArea": 0
+    },
+    "SM_ARC_Skyline_A": {
+      "triangles": 1732,
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "bounds": [
+        [
+          -40.0,
+          -4.935,
+          -8.25
+        ],
+        [
+          39.56,
+          4.175,
+          12.41
+        ]
+      ],
+      "zeroArea": 0,
+      "uv0": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "uv1": {
+        "collapsed": 0,
+        "flipped": 0
+      },
+      "lightmapCoverage": 0.6653,
+      "overlapFaces": 0
+    }
+  }
+}

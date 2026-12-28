@@ -1,0 +1,9 @@
+Timeout (0:00:12)!
+Thread 0x00001f20 (most recent call first):
+  File "D:\Projet\190627f\ArtSource\Temp\FindSculpt.py", line 217 in <module>
+Timeout (0:00:12)!
+Thread 0x00001f20 (most recent call first):
+  File "D:\Projet\190627f\ArtSource\Temp\FindSculpt.py", line 217 in <module>
+Timeout (0:00:12)!
+Thread 0x00001f20 (most recent call first):
+  File "D:\Projet\190627f\ArtSource\Temp\FindSculpt.py", line 217 in <module>

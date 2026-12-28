@@ -1,0 +1,136 @@
+{
+  "asset": "TITAN-ART-ENV-01",
+  "units": "m",
+  "deckHeight": 0,
+  "positionsX": {
+    "Pavilion": [
+      0.0
+    ],
+    "Span": [
+      -36.0,
+      -28.0,
+      -20.0,
+      -12.0,
+      12.0,
+      20.0,
+      28.0
+    ],
+    "Terminal": [
+      36.0
+    ]
+  },
+  "maps": {
+    "M_ARC_Kashi": {
+      "BaseColor": "Materials/ENV01/T_Kashi_BaseColor.png",
+      "MetalAO": "Materials/ENV01/T_Kashi_MetalAO.png",
+      "Normal": "Materials/ENV01/T_Kashi_Normal.png"
+    },
+    "M_ARC_Shafaq": {
+      "BaseColor": "Materials/ENV01/T_Shafaq_BaseColor.png",
+      "MetalAO": "Materials/ENV01/T_Shafaq_MetalAO.png",
+      "Normal": "Materials/ENV01/T_Shafaq_Normal.png"
+    },
+    "M_ARC_SunfallQ": {
+      "BaseColor": "Materials/ENV01/T_SunfallQ_BaseColor.png",
+      "MetalAO": "Materials/ENV01/T_SunfallQ_MetalAO.png",
+      "Normal": "Materials/ENV01/T_SunfallQ_Normal.png"
+    }
+  },
+  "packing": {
+    "MetalAO": "Linear R metallic, G occlusion, A smoothness",
+    "Normal": "Tangent +Y",
+    "BaseColor": "sRGB"
+  },
+  "modules": {
+    "Span": {
+      "levels": [
+        {
+          "path": "Exports/ENV01/SM_ARC_Span_A_LOD0.fbx",
+          "triangles": 4868
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Span_A_LOD1.fbx",
+          "triangles": 964
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Span_A_LOD2.fbx",
+          "triangles": 348
+        }
+      ],
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "collision": "Exports/ENV01/UCX_ARC_Span_A.fbx"
+    },
+    "Pavilion": {
+      "levels": [
+        {
+          "path": "Exports/ENV01/SM_ARC_Pavilion_A_LOD0.fbx",
+          "triangles": 15580
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Pavilion_A_LOD1.fbx",
+          "triangles": 3988
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Pavilion_A_LOD2.fbx",
+          "triangles": 1172
+        }
+      ],
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "collision": "Exports/ENV01/UCX_ARC_Pavilion_A.fbx"
+    },
+    "Terminal": {
+      "levels": [
+        {
+          "path": "Exports/ENV01/SM_ARC_Terminal_A_LOD0.fbx",
+          "triangles": 2412
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Terminal_A_LOD1.fbx",
+          "triangles": 548
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Terminal_A_LOD2.fbx",
+          "triangles": 316
+        }
+      ],
+      "slots": [
+        "M_ARC_Shafaq",
+        "M_ARC_Kashi"
+      ],
+      "collision": "Exports/ENV01/UCX_ARC_Terminal_A.fbx"
+    },
+    "Sunfall": {
+      "levels": [
+        {
+          "path": "Exports/ENV01/SM_ARC_Sunfall_A_LOD0.fbx",
+          "triangles": 10560
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Sunfall_A_LOD1.fbx",
+          "triangles": 3120
+        },
+        {
+          "path": "Exports/ENV01/SM_ARC_Sunfall_A_LOD2.fbx",
+          "triangles": 736
+        }
+      ],
+      "slots": [
+        "M_ARC_SunfallQ"
+      ],
+      "collision": "Exports/ENV01/UCX_ARC_Sunfall_A.fbx"
+    }
+  },
+  "distant": "Exports/ENV01/SM_ARC_Skyline_A.fbx",
+  "bridgeTotals": [
+    52068,
+    11284,
+    3924
+  ],
+  "distantTriangles": 1732
+}

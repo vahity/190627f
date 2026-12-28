@@ -1,0 +1,54 @@
+{
+  "version": "5.2.1 LTS",
+  "packed": {
+    "T_Drum_BaseColor.png": 2048,
+    "T_Drum_MetallicSmoothness.png": 2048,
+    "T_Drum_Normal.png": 2048,
+    "T_Electrum_BaseColor.png": 512,
+    "T_Electrum_MetallicSmoothness.png": 512,
+    "T_Electrum_Normal.png": 512,
+    "T_Ivory_BaseColor.png": 1024,
+    "T_Ivory_MetallicSmoothness.png": 1024,
+    "T_Ivory_Normal.png": 1024,
+    "T_Lichen_BaseColor.png": 512,
+    "T_Lichen_MetallicSmoothness.png": 512,
+    "T_Lichen_Normal.png": 512
+  },
+  "renders": [
+    "SM_ARC_SunfallPillar_A_01_Hero.png",
+    "SM_ARC_SunfallPillar_A_02_Crown.png",
+    "SM_ARC_SunfallPillar_A_03_Socle.png"
+  ],
+  "sourceParts": 29,
+  "materials": [
+    "M_ARC_Ivory",
+    "M_ARC_Electrum",
+    "M_ARC_Drum",
+    "M_ARC_Lichen"
+  ],
+  "fbx": {
+    "triangles": 156198,
+    "bounds": [
+      [
+        -0.86988,
+        -0.86968,
+        -0.0
+      ],
+      [
+        0.87085,
+        0.87068,
+        5.17959
+      ]
+    ],
+    "parts": {
+      "SM_ARC_SunfallPillar_A": {
+        "triangles": 156198,
+        "zeroArea": 0,
+        "zeroUV": 0,
+        "mirrored": 0,
+        "uvMin": -2.492,
+        "uvMax": 10.02
+      }
+    }
+  }
+}

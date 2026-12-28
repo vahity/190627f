@@ -1,0 +1,4 @@
+TITAN | MEHR • Unity Audio
+Copy TITAN-Audio into Assets/_Project/Audio. This is a media pack only. It does not change any scene or override Inspector assignments.
+Music stereo 48 kHz. Arrival once at emergence. Crossfade at about 10 s to BattleLoop with loop enabled. Battle is the alternate full 64 s take. Never play the two battle files together.
+50 mono spatial effects in 14 folders are layered edits from 12 newly generated source clips. Choose randomly within one folder, avoid immediate repeat. Start conservatively with music -14 dB, effects -9 dB. Tune by ear. Play Roar at head, Footfall at foot contact. Keep CombatDialogues empty for user voices. Do not layer all variants simultaneously. BattleRumble is earthquake ambience. Preserve existing wind and noncombat music.

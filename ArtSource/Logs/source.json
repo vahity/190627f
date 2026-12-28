@@ -1,0 +1,249 @@
+{
+  "triangles": 156198,
+  "bounds": [
+    [
+      -0.86988,
+      -0.86968,
+      0.0
+    ],
+    [
+      0.87085,
+      0.87068,
+      5.17959
+    ]
+  ],
+  "parts": {
+    "01 | Worn foundation": {
+      "triangles": 2300,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.513,
+      "uvMax": 3.865
+    },
+    "02 | Stepped socle": {
+      "triangles": 2460,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.458,
+      "uvMax": 3.352
+    },
+    "03 | Square reveal": {
+      "triangles": 892,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -1.323,
+      "uvMax": 9.884
+    },
+    "04 | Attic torus": {
+      "triangles": 6396,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.443,
+      "uvMax": 2.565
+    },
+    "05 | Torus piping": {
+      "triangles": 764,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -1.242,
+      "uvMax": 7.864
+    },
+    "06 | Foot chasing": {
+      "triangles": 956,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -1.132,
+      "uvMax": 7.32
+    },
+    "10 | Frieze bed": {
+      "triangles": 892,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.402,
+      "uvMax": 2.549
+    },
+    "10 | Guilloche": {
+      "triangles": 4720,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.008,
+      "uvMax": 3.776
+    },
+    "10 | Filament": {
+      "triangles": 4828,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.01,
+      "uvMax": 9.96
+    },
+    "07 | Bell": {
+      "triangles": 1532,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.384,
+      "uvMax": 2.074
+    },
+    "07 | Folded sepals": {
+      "triangles": 4600,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": 0.0,
+      "uvMax": 1.357
+    },
+    "08 | Damascene": {
+      "triangles": 11560,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.017,
+      "uvMax": 2.418
+    },
+    "09 | Ionic curls": {
+      "triangles": 11800,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.003,
+      "uvMax": 1.262
+    },
+    "11 | Twenty hollow reeds": {
+      "triangles": 13436,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.169,
+      "uvMax": 1.001
+    },
+    "12 | Chased pinstripes": {
+      "triangles": 2120,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.002,
+      "uvMax": 1.499
+    },
+    "13 | Solar cartouche": {
+      "triangles": 4272,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.096,
+      "uvMax": 1.069
+    },
+    "14 | Meridian": {
+      "triangles": 3488,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.263,
+      "uvMax": 1.892
+    },
+    "21 | Bell": {
+      "triangles": 1532,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.41,
+      "uvMax": 2.04
+    },
+    "22 | Folded sepals": {
+      "triangles": 4600,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": 0.0,
+      "uvMax": 1.639
+    },
+    "23 | Damascene": {
+      "triangles": 11560,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.017,
+      "uvMax": 2.877
+    },
+    "24 | Ionic curls": {
+      "triangles": 11800,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.003,
+      "uvMax": 1.23
+    },
+    "25 | Echinus": {
+      "triangles": 4348,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.333,
+      "uvMax": 2.484
+    },
+    "26 | Neck chasing": {
+      "triangles": 956,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -1.269,
+      "uvMax": 8.118
+    },
+    "27 | Abacus chasing": {
+      "triangles": 764,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -1.261,
+      "uvMax": 7.92
+    },
+    "28 | Frieze bed": {
+      "triangles": 892,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.395,
+      "uvMax": 2.502
+    },
+    "28 | Guilloche": {
+      "triangles": 4720,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.008,
+      "uvMax": 3.677
+    },
+    "28 | Filament": {
+      "triangles": 4828,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.01,
+      "uvMax": 10.02
+    },
+    "31 | Cleft architrave": {
+      "triangles": 8638,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -2.492,
+      "uvMax": 3.261
+    },
+    "40 | Cushion moss": {
+      "triangles": 24544,
+      "zeroArea": 0,
+      "zeroUV": 0,
+      "mirrored": 0,
+      "uvMin": -0.089,
+      "uvMax": 1.086
+    }
+  }
+}
